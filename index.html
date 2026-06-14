@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#5b6ee1" />
+  <title>Pronominaladverbien – Karten</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <p class="label">Deutsch B1–B2</p>
+        <h1>Pronominaladverbien</h1>
+      </div>
+      <button id="installBtn" class="ghost hidden">Installieren</button>
+    </header>
+
+    <main>
+      <section id="menu" class="panel">
+        <h2>Выберите режим</h2>
+        <p class="hint">Тренируем указательные местоименные наречия: darin, darauf, daneben, darunter...</p>
+        <div class="mode-grid">
+          <button class="mode" data-mode="replace">1. Заменить группу</button>
+          <button class="mode" data-mode="translate">2. Перевести предложение</button>
+          <button class="mode" data-mode="choose">3. Выбрать наречие</button>
+        </div>
+      </section>
+
+      <section id="trainer" class="panel hidden">
+        <div class="topline">
+          <button id="backBtn" class="ghost">← Menü</button>
+          <div class="counter"><span id="current">1</span>/<span id="total">15</span></div>
+        </div>
+
+        <div class="progress"><div id="progressBar"></div></div>
+
+        <div id="card" class="card" tabindex="0" role="button" aria-label="Karte umdrehen">
+          <div class="card-inner">
+            <div class="card-face front">
+              <p id="modeTitle" class="label"></p>
+              <div id="frontText" class="card-text"></div>
+              <p class="tap">Нажмите на карточку, чтобы увидеть ответ</p>
+            </div>
+            <div class="card-face back">
+              <p class="label">Antwort</p>
+              <div id="backText" class="card-text"></div>
+              <p id="note" class="note"></p>
+            </div>
+          </div>
+        </div>
+
+        <div id="choices" class="choices hidden"></div>
+
+        <div class="buttons">
+          <button id="prevBtn">← Zurück</button>
+          <button id="shuffleBtn">Mischen</button>
+          <button id="nextBtn">Weiter →</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

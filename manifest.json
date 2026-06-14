@@ -1,0 +1,13 @@
+{
+  "name": "Pronominaladverbien Karten",
+  "short_name": "Da-Wörter",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef2ff",
+  "theme_color": "#5b6ee1",
+  "description": "Interaktive Karten zum Training deutscher Pronominaladverbien.",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
